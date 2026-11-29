@@ -4,7 +4,7 @@
 #                 same, but each message should be personalized with the
 #                 person’s name.
 
-names= ['Ash','Misty','Brok']
+names= ["Ash", "Misty", "Brok"]
 print("Hello, Pokemon Trainer", names[0])
 print("Hello, Pokemon Trainer", names[1])
 print("Hello, Pokemon Trainer", names[2])
