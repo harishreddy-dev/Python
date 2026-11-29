@@ -2,7 +2,7 @@
 #                  print that person’s name in lowercase, uppercase, and
 #                  title case.
 
-name = 'Harish Reddy'
+name = "Harish Reddy"
 print(name.lower())
 print(name.upper())
 print(name.title())
