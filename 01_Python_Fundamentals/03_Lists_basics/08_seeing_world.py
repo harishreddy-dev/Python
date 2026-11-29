@@ -20,17 +20,26 @@
 # • Use sort() to change your list so it’s stored in reverse-alphabetic-
 # -al order.Print the list to show that its order has changed.
 
-places = ['New York','Vinland','Scotland','London','Himalayas']
+places = ["New York", "Vinland", "Scotland", "London", "Himalayas"]
+
 print(places)
 print(sorted(places))
 print(places)
 print(sorted(places,reverse=True))
 print(places)
+
 places.reverse()
+
 print(places)
+
 places.reverse()
+
 print(places)
+
 places.sort()
+
 print(places)
+
 places.sort(reverse=True)
+
 print(places)

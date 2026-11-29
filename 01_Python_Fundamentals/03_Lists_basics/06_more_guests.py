@@ -11,18 +11,23 @@
 #   list.
 
 print("Dinner Party")
-guests = ['Harry Potter','Ronold Weasly','Hermione Granger']
+guests = ["Harry Potter", "Ronold Weasly", "Hermione Granger"]
+
 print(f"Hey, {guests[0]} can you come home for Dinner...")
 print(f"Hey, {guests[1]} can you come home for Dinner...")
 print(f"Hey, {guests[2]} can you come home for Dinner...")
 print(f"Oh!, Hermione Granger said she is unable to come to dinner...")
-guests.remove('Hermione Granger')
-guests.append('Prof.Snape')
+
+guests.remove("Hermione Granger")
+guests.append("Prof.Snape")
+
 print(f"Hey, {guests[2]} can you come home for Dinner...")
 print("Hey, Guys i found a bigger table.")
-guests.insert(0,'Draco Malfoy')
-guests.insert(2,'Fred Weasly')
-guests.append('Tom Riddle')
+
+guests.insert(0, "Draco Malfoy")
+guests.insert(2, "Fred Weasly")
+guests.append("Tom Riddle")
+
 print(f"Hey, {guests[0]} can you come home for Dinner...")
 print(f"Hey, {guests[1]} can you come home for Dinner...")
 print(f"Hey, {guests[2]} can you come home for Dinner...")

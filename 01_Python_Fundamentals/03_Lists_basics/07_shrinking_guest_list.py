@@ -14,18 +14,23 @@
 #   list at the end of your program.
 
 print("Dinner Party")
-guests = ['Harry Potter','Ronold Weasly','Hermione Granger']
+guests = ["Harry Potter", "Ronold Weasly", "Hermione Granger"]
+
 print(f"Hey, {guests[0]} can you come home for Dinner...")
 print(f"Hey, {guests[1]} can you come home for Dinner...")
 print(f"Hey, {guests[2]} can you come home for Dinner...")
 print(f"Oh!, Hermione Granger said she is unable to come to dinner...")
-guests.remove('Hermione Granger')
-guests.append('Prof.Snape')
+
+guests.remove("Hermione Granger")
+guests.append("Prof.Snape")
+
 print(f"Hey, {guests[2]} can you come home for Dinner...")
 print("Hey, Guys i found a bigger table.")
-guests.insert(0,'Draco Malfoy')
-guests.insert(2,'Fred Weasly')
-guests.append('Tom Riddle')
+
+guests.insert(0, "Draco Malfoy")
+guests.insert(2, "Fred Weasly")
+guests.append("Tom Riddle")
+
 print(f"Hey, {guests[0]} can you come home for Dinner...")
 print(f"Hey, {guests[1]} can you come home for Dinner...")
 print(f"Hey, {guests[2]} can you come home for Dinner...")
@@ -35,13 +40,21 @@ print(f"Hey, {guests[5]} can you come home for Dinner...")
 
 print("Hey, Sorry Everyone the new dinner table can't arrive in time.")
 print("I can only invite 2 people only...")
+
 deleted_guest = guests.pop()
+
 print(f"Sorry {deleted_guest}, your dinner invitation is canceled.")
+
 deleted_guest = guests.pop()
+
 print(f"Sorry {deleted_guest}, your dinner invitation is canceled.")
+
 deleted_guest = guests.pop()
+
 print(f"Sorry {deleted_guest}, your dinner invitation is canceled.")
+
 deleted_guest = guests.pop()
+
 print(f"Sorry {deleted_guest}, your dinner invitation is canceled.")
 print("----------------------------------------------------------------------")
 print(f"Hey, {guests[0]} you are still invited to dinner.")

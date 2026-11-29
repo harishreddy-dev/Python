@@ -8,7 +8,8 @@
 #   -ave in common. You could print a sentence, such as Any of these anim-
 #   -als would make a great pet!
 
-animals = ['Golden Retriever','German Shepherd','Husky']
+animals = ["Golden Retriever","German Shepherd","Husky"]
+
 for animal in animals:
     print("This dog would make a great pet:",animal)
 

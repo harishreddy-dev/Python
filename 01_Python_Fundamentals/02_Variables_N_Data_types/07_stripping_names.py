@@ -7,6 +7,7 @@
 #                       three stripping functions lstrip(),rstrip() and strip().
 
 name = "\t       Harish                         \n"
+
 print(name)
 print(name.lstrip())
 print(name.rstrip())
