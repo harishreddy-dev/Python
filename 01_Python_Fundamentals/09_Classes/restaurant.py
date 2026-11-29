@@ -11,7 +11,7 @@
 
 class Restaurant:
     def __init__(self, restaurant_name, cuisine_type):
-        "Intializes the attributes of the instance."
+        "Intializes the attributes of the restaurant instance."
         self.restaurant_name = restaurant_name
         self.cuisine_type = cuisine_type
 
