@@ -10,6 +10,7 @@
 
 
 class Restaurant:
+    """A simple Model to represent a Restaurant."""
     def __init__(self, restaurant_name, cuisine_type):
         "Intializes the attributes of the restaurant instance."
         self.restaurant_name = restaurant_name
