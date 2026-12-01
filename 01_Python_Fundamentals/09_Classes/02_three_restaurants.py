@@ -3,6 +3,8 @@
 #                         call describe_restaurant() for each instance.
 
 # class restaurant is from ex: 9.1
+
+
 from restaurant import Restaurant
 
 

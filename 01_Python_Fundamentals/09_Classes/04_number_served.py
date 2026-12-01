@@ -13,7 +13,6 @@
 # say, a day of business.
 
 
-
 class Restaurant:
     """A simple Model to represent a Restaurant."""
 
