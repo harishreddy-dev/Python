@@ -16,27 +16,33 @@
 
 class Restaurant:
     """A simple Model to represent a Restaurant."""
+
     def __init__(self, restaurant_name, cuisine_type):
         """Intializes the attributes of the restaurant instance."""
+
         self.restaurant_name = restaurant_name
         self.cuisine_type = cuisine_type
         self.number_served = 0
 
     def describe_restaurant(self):
         """Prints information about restaurant."""
+
         print(f"The Restaurant Name is: {self.restaurant_name}")
         print(f"The Cuisine Type is: {self.cuisine_type}")
 
     def open_restaurant(self):
         """Prints that the restaurant is open."""
+
         print("The restaurant is open....")
 
     def set_number_served(self, customers):
         """Updates the no.of customers served."""
+
         self.number_served = customers
 
     def increment_number_served(self, served_customers):
-        """Increments the no.of customers been served."""
+        """Increment the number of customers served."""
+
         self.number_served += served_customers
 
 

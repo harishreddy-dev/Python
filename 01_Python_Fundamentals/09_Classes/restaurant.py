@@ -11,18 +11,22 @@
 
 class Restaurant:
     """A simple Model to represent a Restaurant."""
+    
     def __init__(self, restaurant_name, cuisine_type):
-        "Intializes the attributes of the restaurant instance."
+        """Intializes the attributes of the restaurant instance."""
+
         self.restaurant_name = restaurant_name
         self.cuisine_type = cuisine_type
 
     def describe_restaurant(self):
-        "Prints information about restaurant."
+        """Prints information about restaurant."""
+
         print(f"The Restaurant Name is: {self.restaurant_name}")
         print(f"The Cuisine Type is: {self.cuisine_type}")
 
     def open_restaurant(self):
-        "Prints that the restaurant is open."
+        """Prints that the restaurant is open."""
+
         print("The restaurant is open....")
 
 

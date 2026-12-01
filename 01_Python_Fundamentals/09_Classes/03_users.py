@@ -11,22 +11,26 @@
 
 class User:
     """A simple Model to represent a User."""
+
     def __init__(self, first_name, last_name, gender, age):
-        "Intializes the attributes of a user instance."
+        """Intializes the attributes of a user instance."""
+
         self.first_name = first_name
         self.last_name = last_name
         self.gender = gender
         self.age = age
 
     def describe_user(self):
-        "Prints user details."
+        """Prints user details."""
+
         print(f"your first name: {self.first_name}")
         print(f"your last name: {self.last_name}")
         print(f"your gender: {self.gender}")
         print(f"your age: {self.age}")
 
     def greet_user(self):
-        "Prints a greeting message."
+        """Prints a greeting message."""
+        
         print(f"Hello, {self.first_name}...\n")
 
 
