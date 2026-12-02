@@ -36,17 +36,20 @@ class Restaurant:
 
 # IceCreamStand Class.
 class IceCreamStand(Restaurant):
-    """"""
+    """Represent an ice cream stand, a specific kind of restaurant."""
+
     def __init__(self,
                 restaurant_name, 
                 cuisine_type, 
                 flavors=["Vanilla", "Chocolate", "Strawberry"]):
-        
+        """Initialize the restaurant details and available ice cream flavors."""
+
         super().__init__(restaurant_name, cuisine_type)
         self.flavors = flavors
 
     def display_flavors(self):
-        """"""
+        """Display all available ice cream flavors."""
+        
         print("The available Ice Cream Falvors:")
         for flavor in self.flavors:
             print(flavor)
