@@ -34,6 +34,7 @@ class User:
         print(f"Hello, {self.first_name}...\n")
 
 
+# Creates 3 users instances from User Class.
 user_01 = User("Harish", "Pothireddy", "male", 19)
 user_02 = User("Neha", "Shetty", "female", 22)
 user_03 = User("Ramesh", "Sing", "male", 32)
