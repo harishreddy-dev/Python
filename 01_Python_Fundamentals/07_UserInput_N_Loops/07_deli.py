@@ -6,7 +6,7 @@
 #            finished sandwiches. After all the sandwiches have been made,
 #            print a message listing each sandwich that was made.
 
-sandwich_orders = ['grill cheese sandwich','pastrami','chicken sandwich','veg sandwich','tuna sandwich']
+sandwich_orders = ['grill cheese sandwich', 'pastrami','chicken sandwich','veg sandwich','tuna sandwich']
 
 finished_sandwiches = []
 
