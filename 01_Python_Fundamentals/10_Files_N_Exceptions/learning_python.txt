@@ -1,0 +1,6 @@
+In Python you can store and manipulate data using variables and data types.
+In Python you can control program flow using conditional statements and loops.
+In Python you can organize reusable code using functions.
+In Python you can manage collections using lists, tuples, sets, and dictionaries.
+In Python you can organize code using modules and packages.
+In Python you can handle errors, work with files, and create classes and objects.
