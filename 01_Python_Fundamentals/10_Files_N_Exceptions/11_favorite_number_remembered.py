@@ -14,13 +14,14 @@ import json
 
 path = Path("fav_number.json")
 
-data = path.read_text()
-if data.strip():
-    content = json.loads(data)
-    print(f"I know your favorite number! It’s {content}.")
+if path.exists():
+    data = path.read_text()
+    if data.strip():
+        content = json.loads(data)
+        print(f"I know your favorite number! It’s {content}.")
 
-else:
-    number = int(input("Enter a Num: "))    
-    path.write_text(json.dumps(number))
+    else:
+        number = int(input("Enter a Num: "))    
+        path.write_text(json.dumps(number))
 
 
