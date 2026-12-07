@@ -2,7 +2,7 @@
 #                         favorite number. Use json.dumps() to store 
 #                         this number in a file. Write a separate program
 #                         that reads in this value and prints the message
-#                         “I know your favorite number! It’s _____.
+#                         "I know your favorite number! It’s _____."
 
 
 from pathlib import Path
@@ -18,6 +18,17 @@ def favorite_number():
 
 favorite_number()
 
+
+# 2nd Program to read fav_number.json
+
+
+from pathlib import Path
+import json
+
+path = Path("fav_number.json")
+
+content = json.loads(path.read_text())
+print(f"I know your favorite number! It’s {content}.")
 
 
 
