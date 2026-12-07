@@ -20,6 +20,7 @@ favorite_number()
 
 
 # 2nd Program to read fav_number.json
+# (Note: store this program in another file according to question.)
 
 
 from pathlib import Path
