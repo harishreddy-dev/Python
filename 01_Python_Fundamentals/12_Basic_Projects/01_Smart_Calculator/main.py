@@ -17,7 +17,6 @@ def get_inputs():
             return choice, a, b
 
 
-
 def get_choice():
     """Prompts user for choice and Return choice."""
 
