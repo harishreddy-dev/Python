@@ -74,26 +74,31 @@ def get_result(requirements):
 def main():
     """Calls the required functions, gets result and display."""
 
-    while True:
+    print("Calculator Application:")
 
-        print("Calculator Application:")
-        requirements = get_inputs()
-        if requirements:
-            operation, a, b = requirements
-            result = get_result(requirements)
-        else:
-            continue
-        
-        print(f"The {operation} of {a} and {b}:", result)
+    try:
 
-        choice = input("Press y to try again: ")
+        while True:
 
-        if choice == "y":
-            continue
-        else:
-            print("Thank you...")
-            break
+            requirements = get_inputs()
+            if requirements:
+                operation, a, b = requirements
+                result = get_result(requirements)
+            else:
+                continue
+            
+            print(f"The {operation} of {a} and {b}:", result)
 
+            choice = input("Press y to try again: ").lower().strip()
+
+            if choice == "y":
+                continue
+            else:
+                print("Thank you...")
+                break
+
+    except KeyboardInterrupt:
+        print("Thank you...")
 
 if __name__ == "__main__":
     main()
