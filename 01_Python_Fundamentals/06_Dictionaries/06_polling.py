@@ -11,7 +11,7 @@ favorite_languages = {
     "jen": "python",
     "sarah": "c",
     'edward': 'rust',
-    "phil": 'python', 
+    "phil": "python", 
 }
 
 people = ['jen','ron','alex','sarah','tony','phil'] 
