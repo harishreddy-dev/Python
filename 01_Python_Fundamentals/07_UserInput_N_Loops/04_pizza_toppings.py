@@ -5,7 +5,7 @@
 
 while True:
     topping = input("Enter your toppings: ").lower()
-    if topping == 'quit':
+    if topping == "quit":
         break
     else:
         print(f"{topping} will be added to your pizza...")
