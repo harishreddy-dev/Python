@@ -7,18 +7,19 @@
 # • Write one version of this program that runs the if block and another
 #   that runs the else block.
 
-alien_colour = 'green'
+
+alien_colour = "green"
 
 # if version
-if alien_colour == 'green':
+if alien_colour == "green":
     print("Hey, you earned 5 points...")
 else:
     print("Hey, you earned 10 points...")
 
-alien_colour = 'yellow'
+alien_colour = "yellow"
 
 # else version
-if alien_colour == 'green':
+if alien_colour == "green":
     print("Hey, you earned 5 points...")
 else:
     print("Hey, you earned 10 points...")

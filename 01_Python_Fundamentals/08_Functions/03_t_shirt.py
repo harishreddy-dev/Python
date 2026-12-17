@@ -6,11 +6,13 @@
 #               shirt. Call the function a second time using keyword ar-
 #               -guments.
 
+
 def make_shirt(size, message):
     """prints sentences summarizing size and message printed on a T-shirt."""
+    
     print(f"The size of your T-shirt: {size}")
     print(f"The message on your T-shirt: {message}")
 
-make_shirt("M", "Hello, World!...")
-
-make_shirt(size="XL", message="Bye, World!...")
+if __name__ == "__main__":
+    make_shirt("M", "Hello, World!...")
+    make_shirt(size="XL", message="Bye, World!...")

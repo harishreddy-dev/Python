@@ -14,6 +14,7 @@
 # • If the person is age 65 or older, print a message that the person is
 #   an elder.
 
+
 age = 19
 
 if 0 < age < 2:

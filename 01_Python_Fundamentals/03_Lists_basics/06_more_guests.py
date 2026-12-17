@@ -10,6 +10,7 @@
 # • Print a new set of invitation messages, one for each person in your 
 #   list.
 
+
 print("Dinner Party")
 guests = ["Harry Potter", "Ronold Weasly", "Hermione Granger"]
 

@@ -5,8 +5,11 @@
 #                     sure to include a book title as an argument 
 #                     in the function call.
 
+
 def favorite_book(title):
     """prints a message about a favorite book."""
+    
     print(f"One of my favorite books is {title}")
 
-favorite_book("Atomic Habits")
+if __name__ == "__main__":
+    favorite_book("Atomic Habits")

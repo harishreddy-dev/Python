@@ -2,10 +2,11 @@
 #                         statement describing each test and your predi-
 #                         -ction for the results of each test.
 
-car = 'Toyota'
-print(car == 'Toyota')
+
+car = "Toyota"
+print(car == "Toyota")
 print("My Prediction: True")
 
-city = 'New York'
-print(city == 'Hyderabad')
+city = "New York"
+print(city == "Hyderabad")
 print("My prediction: False")

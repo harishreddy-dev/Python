@@ -13,6 +13,7 @@
 #   empty list. Print your list to make sure you actually have an empty 
 #   list at the end of your program.
 
+
 print("Dinner Party")
 guests = ["Harry Potter", "Ronold Weasly", "Hermione Granger"]
 

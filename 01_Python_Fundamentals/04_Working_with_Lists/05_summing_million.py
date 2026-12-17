@@ -5,7 +5,8 @@
 #                         to see how quickly Python can add a million 
 #                         numbers.
 
-numbers = [num for num in range(1,100_00_01)]
+
+numbers = [num for num in range(1, 100_00_01)]
 
 print(min(numbers))
 print(max(numbers))

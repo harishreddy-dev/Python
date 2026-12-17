@@ -4,6 +4,7 @@
 #                       Include a block of code that prints the results 
 #                       of the poll.
 
+
 responses = {}
 
 polling_active = True
@@ -16,7 +17,7 @@ while polling_active:
 
     repeat = input("Would you like to let another person respond? (yes/no): ")
 
-    if repeat == 'no':
+    if repeat == "no":
         polling_active = False
 
 print("\n--- Poll Results ---")

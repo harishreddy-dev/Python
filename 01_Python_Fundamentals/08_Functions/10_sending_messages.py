@@ -6,6 +6,7 @@
 #                         both of your lists to make sure the messages 
 #                         were moved correctly.
 
+
 msg = [
     "Hello, World!",
     "Love, World?",
@@ -14,6 +15,7 @@ msg = [
 
 def send_messages(messages):
     """Print each message, move it to sent_messages, and remove it from messages."""
+
     sent_messages = []
     i = 0 
     while messages:
@@ -23,5 +25,6 @@ def send_messages(messages):
 
     return sent_messages
 
-print(send_messages(msg))
-print(msg)
+if __name__ == "__main__":
+    print(send_messages(msg))
+    print(msg)

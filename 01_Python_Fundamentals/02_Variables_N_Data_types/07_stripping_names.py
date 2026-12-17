@@ -6,6 +6,7 @@
 #                       is displayed. Then print the name using each of the
 #                       three stripping functions lstrip(),rstrip() and strip().
 
+
 name = "\t       Harish                         \n"
 
 print(name)

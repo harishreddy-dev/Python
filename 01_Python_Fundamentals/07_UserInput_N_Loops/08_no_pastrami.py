@@ -6,9 +6,10 @@
 #                   occurrences of 'pastrami' from sandwich_orders. Make
 #                   sure no pastrami sandwiches end up in finished_sandwiches.
 
-sandwich_orders = ['pastrami sandwich','grill cheese sandwich',
-                   'pastrami sandwich','chicken sandwich','veg sandwich',
-                   'tuna sandwich','pastrami sandwich']
+
+sandwich_orders = ["pastrami sandwich", "grill cheese sandwich",
+                   "pastrami sandwich", "chicken sandwich", "veg sandwich",
+                   "tuna sandwich", "pastrami sandwich"]
 
 print("The Deli has run out of pastrami...")
 

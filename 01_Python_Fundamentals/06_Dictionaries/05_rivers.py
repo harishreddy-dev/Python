@@ -6,6 +6,7 @@
 # • Use a loop to print the name of each river included in the dictionary.
 # • Use a loop to print the name of each country included in the dictionary.
 
+
 rivers = {
     "ganga" : "india",
     "nile" : "egypt",

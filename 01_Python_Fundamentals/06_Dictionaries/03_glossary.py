@@ -10,6 +10,7 @@
 #   Use the newline character (\n) to insert a blank line between each 
 #   word-meaning pair in your output. {without aloop.}
 
+
 glossary ={
     "variable" : "Which gives info of size, range, operations of a data.",
     "data type" : "Which used to identify the type of data.",

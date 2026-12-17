@@ -6,32 +6,31 @@
 # • Write three versions of this program, making sure each message is printed
 #   for the appropriate color alien.
 
-alien_color = 'green'
+
+alien_color = "green"
 
 # version 1
-if alien_color == 'green':
+if alien_color == "green":
     print("Hey, you earned 5 points...")
-elif alien_color == 'yellow':
+elif alien_color == "yellow":
     print("Hey, you earned 10 points...")
 else:
     print("Hey, you earned 15 points...")
 
-
-alien_color = 'yellow'
+alien_color = "yellow"
 
 # version 2
-if alien_color == 'green':
+if alien_color == "green":
     print("Hey, you earned 5 points...")
-elif alien_color == 'yellow':
+elif alien_color == "yellow":
     print("Hey, you earned 10 points...")
 else:
     print("Hey, you earned 15 points...")
 
-
-alien_color = 'red'
+alien_color = "red"
 
 # version 3
-if alien_color == 'green':
+if alien_color == "green":
     print("Hey, you earned 5 points...")
 elif alien_color == 'yellow':
     print("Hey, you earned 10 points...")

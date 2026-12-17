@@ -11,9 +11,10 @@
 # • Make sure your comparison is case insensitive. If 'John' has been u-
 #   -sed,'JOHN' should not be accepted.
 
-current_users = ['neha','harish','rahul','karthika','varun']
 
-new_users = ['Ramu','Harish','Neha','Balu','Sachin']
+current_users = ["neha", "harish", "rahul", "karthika", "varun"]
+
+new_users = ["Ramu", "Harish", "Neha", "Balu", "Sachin"]
 
 for new_user in new_users:
     if new_user.lower() in current_users:

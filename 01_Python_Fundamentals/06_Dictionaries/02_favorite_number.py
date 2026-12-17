@@ -7,6 +7,7 @@
 #                        poll a few friends and get some actual data
 #                        for your program.
 
+
 favorite_numbers = {
     "Neha" : 6,
     "Reddy" : 1,

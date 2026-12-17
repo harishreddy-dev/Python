@@ -3,8 +3,11 @@
 #               this chapter. Call the function, and make sure the message
 #               displays correctly.
 
+
 def display_message():
     """prints a display message."""
+    
     print("I am learning about functions in the chapter.")
 
-display_message()
+if __name__ == "__main__":
+    display_message()

@@ -2,6 +2,7 @@
 #                Pass the list to a function called show_messages(), wh-
 #                -ich prints each text message.
 
+
 msg = [
     "Hello, World!",
     "Love, World?",
@@ -10,7 +11,9 @@ msg = [
  
 def show_messages(messages):
     """Prints a short text messages."""
+
     for message in messages:
         print(message)
 
-show_messages(msg)
+if __name__ == "__main__":
+    show_messages(msg)

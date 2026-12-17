@@ -8,9 +8,9 @@
 #               you have stored about it.
 
 citites = {
-    'Tokyo': {'country' : 'Japan', 'population' : '14 million', 'fact' : 'Technology'},
-    'London': {'country' : 'United Kingdom', 'population' : '9 million', 'fact' : 'History'},
-    'Melbourne':  {'country' : 'Australia', 'population' : '5 million', 'fact' : 'Education'}
+    "Tokyo": {"country" : "Japan", "population" : "14 million", "fact" : "Technolog"},
+    'London': {"country" : "United Kingdom", "population" : "9 million", "fact" : "History"},
+    'Melbourne': {"country" : "Australia", "population" : "5 million", "fact" : "Education"}
 }
 
 for city, city_details in citites.items():

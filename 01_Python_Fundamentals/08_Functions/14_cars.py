@@ -8,12 +8,15 @@
 #             color='blue', tow_package=True) Print the dictionary that’s
 #             returned to make sure all the information was stored correctly.
 
+
 def make_car(manufacturer,model,**car_info):
     """Build and return a dictionary containing information about a car."""
+
     car_info["manufacturer"] = manufacturer
     car_info["model"] = model
 
     return car_info
 
-car = make_car("Toyota", "XUV", color="Black", tow_package=True) 
-print(car)
+if __name__ == "__main__":
+    car = make_car("Toyota", "XUV", color="Black", tow_package=True) 
+    print(car)

@@ -6,12 +6,13 @@
 # • Write one version of this program that passes the if test and another
 #   that fails. (The version that fails will have no output.)
 
-alein_color = 'green'
+
+alein_color = "green"
 
 # pass version
-if alein_color == 'green':
+if alein_color == "green":
     print("You earned 5 points...")
 
 # fail version
-if alein_color == 'red':
+if alein_color == "red":
     print("Red...")

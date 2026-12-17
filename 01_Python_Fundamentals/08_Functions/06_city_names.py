@@ -4,10 +4,13 @@
 #                  Call your function with at least three city-country pairs
 #                  , and print the values that are returned.
 
+
 def city_country(city, country):
     """Returns string format city-country pair."""
+
     return f'"{city.title()}, {country.title()}"'
 
-print(city_country("tokyo", "japan"))
-print(city_country("new york", "usa"))
-print(city_country("hyderabad", "india"))
+if __name__ == "__main__":
+    print(city_country("tokyo", "japan"))
+    print(city_country("new york", "usa"))
+    print(city_country("hyderabad", "india"))

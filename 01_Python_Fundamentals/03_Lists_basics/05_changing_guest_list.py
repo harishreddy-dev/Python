@@ -3,6 +3,7 @@
 #                           set of invitations. You’ll have to think of 
 #                           someone else to invite.
 
+
 guests = ["Harry Potter", "Ronold Weasly", "Hermione Granger"]
 
 print(f"Hey, {guests[0]} can you come home for Dinner...")

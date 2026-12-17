@@ -10,7 +10,8 @@
 
 # example :
 
-squares = [pow(num,2) for num in range(1,11)]
+
+squares = [pow(num,2) for num in range(1, 11)]
 
 # Manually
 print(squares[0])

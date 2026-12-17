@@ -8,10 +8,11 @@
 # • Otherwise, print a generic greeting, such as Hello Jaden, thank you 
 #   for logging in again.
 
-users = ['admin','harish','reddy','neha','athul']
+
+users = ["admin", "harish", "reddy", "neha", "athul"]
 
 for username in users:
-    if username == 'admin':
+    if username == "admin":
         print("Hello admin, would you like to see a status report?")
     else:
         print(f"Hello {username}, thank you for logging in again.")

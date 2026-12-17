@@ -20,6 +20,7 @@
 # • Use sort() to change your list so it’s stored in reverse-alphabetic-
 # -al order.Print the list to show that its order has changed.
 
+
 places = ["New York", "Vinland", "Scotland", "London", "Himalayas"]
 
 print(places)

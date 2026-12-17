@@ -10,16 +10,20 @@
 #   for loop to print the second list. Make sure each new pizza is stored
 #   in the appropriate list.
 
-my_pizzas = ['cheese pizza','chicken pizza','corn pizza']
+
+my_pizzas = ["cheese pizza", "chicken pizza", "corn pizza"]
 friend_pizzas = my_pizzas[:]
 
-my_pizzas.append('mushroom pizza')
-friend_pizzas.append('veg pizza')
+my_pizzas.append("mushroom pizza")
+friend_pizzas.append("veg pizza")
 
 print("My fav pizzas :")
+
 for pizza in my_pizzas:
     print(pizza)
+
 print("\n")
+
 print("My friend fav pizzas :")
 for pizza in friend_pizzas:
     print(pizza)

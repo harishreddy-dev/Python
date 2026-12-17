@@ -7,14 +7,15 @@
 #   If they have not yet taken the poll, print a message inviting them to
 #   take the poll.
 
+
 favorite_languages = {
     "jen": "python",
     "sarah": "c",
-    'edward': 'rust',
+    "edward": "rust",
     "phil": "python", 
 }
 
-people = ['jen','ron','alex','sarah','tony','phil'] 
+people = ["jen", "ron", "alex", "sarah", "tony", "phil"] 
 
 for person in people:
     if person in favorite_languages.keys():

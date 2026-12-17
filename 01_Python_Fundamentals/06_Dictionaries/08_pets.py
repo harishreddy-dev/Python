@@ -4,23 +4,24 @@
 #            list called pets. Next, loop through your list and as you do
 #            print everything you know about each pet.
 
+
 pet_01 = {
-    'animal type' : 'dog',
-    'animal name' : 'tommy',
-    'animal gender' : 'male',
-    'animal onwner_name' : 'jensun'
+    "animal type" : "dog",
+    "animal name" : "tommy",
+    "animal gender" : "male",
+    "animal onwner_name" : "jensun"
 }
-pet_02 ={
-    'animal type' : 'cat',
-    'animal name' : 'norris',
-    'animal gender' : 'female',
-    'animal onwner_name' : 'belly'
+pet_02 = {
+    "animal type" : "cat",
+    "animal name" : "norris",
+    "animal gender" : "female",
+    "animal onwner_name" : "belly"
 }
 pet_03 = {
-    'animal type' : 'horse',
-    'animal name' : 'bean',
-    'animal gender' : 'male',
-    'animal onwner_name' : 'harword'
+    "animal type" : "horse",
+    "animal name" : "bean",
+    "animal gender" : "male",
+    "animal onwner_name" : "harword"
 }
 
 pets = [pet_01, pet_02, pet_03]

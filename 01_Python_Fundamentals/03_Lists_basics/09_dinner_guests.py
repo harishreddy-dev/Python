@@ -2,6 +2,7 @@
 #                     and store their names in a list. and finally print
 #                     no.of people you have invited to dinner.
 
+
 names = ["Elon", "Mark", "Jeff", "Peter", "Stev"]
 
 print("Total no of people for Dinner:",len(names))

@@ -6,11 +6,13 @@
 #                       favorite places. Loop through the dictionary, and
 #                       print each person’s name and their favorite places.
 
+
 favorite_places = {
-    'harish' : ['hyderabad','new york','melbourne'],
-    'sam' : ['mumbai','shimla',],
-    'rahul' : ['bengaluru']
+    "harish" : ["hyderabad", "new york", "melbourne"],
+    "sam" : ["mumbai", "shimla"],
+    "rahul" : ["bengaluru"]
 }
+
 for person, places in favorite_places.items():
     print(f"{person.title()} Favorite places:")
     for place in places:

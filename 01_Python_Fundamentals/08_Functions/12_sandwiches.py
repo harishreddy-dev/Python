@@ -6,14 +6,17 @@
 #                   -tion three times, using a different number of argu-
 #                   -ments each time.
 
+
 def make_sandwich(*toppings):
     """Print a summary of the selected sandwich toppings."""
+
     print("The Selected Toppings on Sandwich:")
     for topping in toppings:
         print(topping)
 
-make_sandwich("cheese", "avocado", "chilly flakes")
-print("_________________________________________________________________")
-make_sandwich("chicken", "cheese")
-print("_________________________________________________________________")
-make_sandwich("egg")
+if __name__ == "__main__":    
+    make_sandwich("cheese", "avocado", "chilly flakes")
+    print("_________________________________________________________________")
+    make_sandwich("chicken", "cheese")
+    print("_________________________________________________________________")
+    make_sandwich("egg")

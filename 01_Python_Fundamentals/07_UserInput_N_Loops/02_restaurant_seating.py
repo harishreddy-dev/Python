@@ -4,6 +4,7 @@
 #                          -ing they’ll have to wait for a table. Other-
 #                          -wise, report that their table is ready.
 
+
 group = int(input("Hey, How many people are in your dinner group: "))
 
 if 8 < group:

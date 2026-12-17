@@ -3,12 +3,13 @@
 #                         Then print each person’s name along with their
 #                         favorite numbers.
 
+
 favorite_numbers = {
-    'Neha' : [6,9],
-    'Reddy' : [1,7],
-    'Harish' : [10,9],
-    'Ramya' : [11,33],
-    'Kiran' : [18,2]
+    "Neha" : [6, 9],
+    "Reddy" : [1, 7],
+    "Harish" : [10, 9],
+    "Ramya" : [11, 33],
+    "Kiran" : [18, 2]
 }
 
 for person, numbers in favorite_numbers.items():
