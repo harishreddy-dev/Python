@@ -1,0 +1,23 @@
+# Prompts user for meal cost, tip(percentage) and prints tip.
+def main():
+    dollars = dollars_to_float(input("How much was the meal? "))
+    percent = percent_to_float(input("What percentage would you like to tip? "))
+    tip = dollars * percent
+    print(f"Leave ${tip:.2f}")
+
+
+# Takes dollars, converts to float.
+def dollars_to_float(d):
+    d = d.strip("$")
+    return float(d)
+
+
+# Takes percentage, converts to float.
+def percent_to_float(p):
+    p = p.strip("%")
+    p = float(p)
+    p = p / 100
+    return p
+
+
+main()
