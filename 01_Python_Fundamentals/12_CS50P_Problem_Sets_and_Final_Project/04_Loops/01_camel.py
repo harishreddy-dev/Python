@@ -1,7 +1,7 @@
 # Prompts user for name of variable, displays it in snake_case.
 def main():
     name = input("camelCase: ")
-    print("snake_case: ", converter(name))
+    print("snake_case:", converter(name))
 
 
 # Takes name, converts it into camelCase to snake_case.
